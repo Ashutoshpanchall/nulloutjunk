@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/wordmark.gif" alt="nulloutjunk — storage full. skill issue." width="100%" />
+<img src="assets/wordmark.gif" alt="nulloutjunk — null the junk. not your work." width="100%" />
 
 <img src="assets/platter.gif" alt="Animated monochrome point-cloud disk platter" width="100%" />
 
