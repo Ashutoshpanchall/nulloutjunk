@@ -1,0 +1,5 @@
+*.log
+report.json
+disk-cleanup-logs/
+.DS_Store
+Thumbs.db
